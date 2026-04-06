@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBVA Ecuador | Liberty County Roleplay</title>
+    <style>
+        :root {
+            --bbva-blue: #004481;
+            --bbva-dark: #043263;
+            --bbva-cyan: #00bcff;
+            --bbva-white: #ffffff;
+            --bbva-gray: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bbva-gray);
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background-color: var(--bbva-blue);
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 4px solid var(--bbva-cyan);
+        }
+
+        .logo h1 {
+            margin: 0;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,68,129,0.85), rgba(0,68,129,0.85)), url('https://images.unsplash.com/photo-1554469384-e58fac16e23a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h2 { font-size: 42px; margin-bottom: 10px; }
+        .hero p { font-size: 20px; margin-bottom: 30px; opacity: 0.9; }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            color: var(--bbva-blue);
+            margin-bottom: 40px;
+            font-size: 32px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            border: 1px solid #eee;
+        }
+
+        .card:hover { transform: translateY(-10px); border-color: var(--bbva-cyan); }
+
+        .card h3 { color: var(--bbva-blue); margin-top: 0; font-size: 22px; }
+        .card ul { padding-left: 20px; color: #555; line-height: 1.8; }
+
+        /* Tarjetas de Crédito */
+        .card-tier {
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        .tier-blue { background: #e1f5fe; color: #01579b; }
+        .tier-gold { background: #fff9c4; color: #fbc02d; }
+        .tier-black { background: #212121; color: #ffffff; }
+
+        .btn-main {
+            background-color: var(--bbva-cyan);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 18px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .btn-main:hover { background-color: #0099cc; box-shadow: 0 4px 15px rgba(0,188,255,0.4); }
+
+        .footer {
+            background-color: var(--bbva-dark);
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .owner-tag {
+            background: rgba(255,255,255,0.1);
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h1>BBVA <span style="font-weight: lighter;">Ecuador</span></h1>
+    </div>
+    <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#estatus">Tarjetas</a>
+        <a href="https://discord.gg/TKBJnGfWk" target="_blank">Entrar al Banco</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Tu Futuro Financiero en Liberty County</h2>
+    <p>Seguridad, Préstamos y Respaldo por <strong>Rodrigo Mendoza</strong></p>
+    <a href="https://discord.gg/TKBJnGfWk" class="btn-main">CREAR MI CUENTA AHORA</a>
+</section>
+
+<div class="container" id="servicios">
+    <h2 class="section-title">Ecosistema BBVA Holding</h2>
+    <div class="grid">
+        
+        <div class="card">
+            <h3>🏦 Banca Global</h3>
+            <ul>
+                <li>Préstamos para negocios.</li>
+                <li>Transferencias 24/7.</li>
+                <li>Gestión de nóminas de Mafia.</li>
+            </ul>
+            <a href="https://discord.gg/TKBJnGfWk" style="color: var(--bbva-cyan); text-decoration: none; font-weight: bold;">Solicitar Info →</a>
+        </div>
+
+        <div class="card">
+            <h3>🚗 Seguros y Leasing</h3>
+            <ul>
+                <li>Seguro contra robos y choques.</li>
+                <li>Planes de pago para autos nuevos.</li>
+                <li>Indemnización por hospitalización.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>🛡️ Seguridad Élite</h3>
+            <ul>
+                <li>Escoltas privados para VIPs.</li>
+                <li>Traslado de dinero seguro.</li>
+                <li>Custodia de armas y joyas.</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+<div class="container" id="estatus" style="background: white; border-radius: 20px; padding: 40px;">
+    <h2 class="section-title">Nuestros Niveles de Cliente</h2>
+    <div class="grid">
+        <div class="card-tier tier-blue">
+            TARJETA BLUE<br>
+            <small>Clientes Iniciales</small>
+        </div>
+        <div class="card-tier tier-gold">
+            TARJETA ORO<br>
+            <small>Empresarios y Aliados</small>
+        </div>
+        <div class="card-tier tier-black">
+            TARJETA VIP BLACK<br>
+            <small>Gobierno y Dueños de Mafia</small>
+        </div>
+    </div>
+    <div style="text-align: center; margin-top: 30px;">
+        <a href="https://discord.gg/TKBJnGfWk" class="btn-main">SOLICITAR TARJETA VIP</a>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="owner-tag">Director General: <strong>Rodrigo Mendoza</strong></div>
+    <p style="margin-top: 20px;">&copy; 2026 BBVA Ecuador - Roleplay Division</p>
+    <p><small>Operando oficialmente en el servidor de Liberty County. Únete a nuestro Discord para trámites legales e ilegales.</small></p>
+    <a href="https://discord.gg/TKBJnGfWk" style="color: #5865F2; text-decoration: none; font-weight: bold;">DISCORD OFICIAL: TKBJnGfWk</a>
+</footer>
+
+</body>
+</html>
